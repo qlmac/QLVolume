@@ -3,14 +3,14 @@
     <channel>
         <title>QLVolume Pro</title>
         <item>
-            <title>0.2.11</title>
-            <pubDate>Wed, 18 Nov 2026 18:36:46 +0800</pubDate>
+            <title>0.2.12</title>
+            <pubDate>Sun, 29 Nov 2026 20:10:47 +0800</pubDate>
             <link>https://github.com/qlmac/QLVolume</link>
-            <sparkle:version>60</sparkle:version>
-            <sparkle:shortVersionString>0.2.11</sparkle:shortVersionString>
+            <sparkle:version>61</sparkle:version>
+            <sparkle:shortVersionString>0.2.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://github.com/qlmac/QLVolume/releases/download/v0.2.11-60/QLVolume-0.2.11-60-Universal.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/qlmac/QLVolume/releases/download/v0.2.11-60/QLVolume-0.2.11-60-Universal.zip" length="4488404" type="application/octet-stream" sparkle:edSignature="svf5R5GMQnzIHkCuzhQf56aGAU06IhMM5Y4jDDgroHnnyDqtQblNzFIPUexQ56thp6NoazMhjUkoRY32M3rmCQ=="/>
+            <sparkle:releaseNotesLink>https://github.com/qlmac/QLVolume/releases/download/v0.2.12-61/QLVolume-0.2.12-61-Universal.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/qlmac/QLVolume/releases/download/v0.2.12-61/QLVolume-0.2.12-61-Universal.zip" length="5254741" type="application/octet-stream" sparkle:edSignature="3R5hkwp9zUg84d9u73rpDHBly27YFvYD4G1tu7mJnse7Rcv9hDBZLNPnW8mYUorIFdGstRnXPtldx1aqv9d4Cg=="/>
         </item>
     </channel>
 </rss>
